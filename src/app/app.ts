@@ -1,10 +1,11 @@
 import { Component, inject, signal } from '@angular/core';
 import { Catalogues } from './catalogues/catalogues';
 import { PanierService } from './cart';
+import { Formulaire } from './formulaire/formulaire';
 
 @Component({
   selector: 'app-root',
-  imports: [Catalogues],
+  imports: [Formulaire],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
